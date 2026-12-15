@@ -24,7 +24,7 @@ p{
     color: white;
     margin: 20px;
     border: 10px solid red;
-} */
+} 
 .div1{
     padding: 20px;
     border: 4px solid rgb(180, 178, 72);
@@ -40,4 +40,13 @@ p{
     margin: 20px;
 
     box-sizing: content-box;
+}*/
+.container
+
+{
+    display: flex;
+    height: 400px;
+    widht: 900px;
+    border: 1px solid black;
+    
 }
